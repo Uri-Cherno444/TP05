@@ -1,0 +1,142 @@
+html {
+  font-size: 14px;
+  position: relative;
+  min-height: 100%;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: #f5f7ff;
+  background: radial-gradient(circle at top left, rgba(82, 133, 255, 0.45), transparent 30%),
+              radial-gradient(circle at bottom right, rgba(255, 64, 176, 0.35), transparent 35%),
+              linear-gradient(135deg, #060b22 0%, #0f173f 50%, #0d1b34 100%);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(255, 255, 255, 0.08), transparent 28%);
+  pointer-events: none;
+  z-index: -1;
+}
+
+.container {
+  max-width: 960px;
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+main {
+  background: rgba(10, 19, 53, 0.90);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 28px;
+  box-shadow: 0 24px 90px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(16px);
+  padding: 2.25rem 2rem;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}
+
+h1, h2, h3, h4 {
+  margin: 0 0 1rem;
+  color: #eef2ff;
+  text-shadow: 0 0 18px rgba(129, 147, 255, 0.32);
+}
+
+h1 {
+  font-size: clamp(2.4rem, 3vw, 4rem);
+  letter-spacing: -0.03em;
+}
+
+h2 {
+  font-size: clamp(1.2rem, 1.7vw, 1.9rem);
+  line-height: 1.35;
+}
+
+p, label, input, button {
+  color: #f8fbff;
+}
+
+label {
+  font-weight: 600;
+}
+
+button, .boton, .btn, a.boton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  border: none;
+  border-radius: 999px;
+  padding: 0.9rem 1.6rem;
+  background: linear-gradient(135deg, rgba(91, 102, 255, 0.95), rgba(255, 86, 184, 0.95));
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+  cursor: pointer;
+  box-shadow: 0 15px 45px rgba(101, 100, 255, 0.18);
+}
+
+button:hover, .boton:hover, .btn:hover, a.boton:hover {
+  transform: translateY(-1px) scale(1.01);
+  box-shadow: 0 24px 60px rgba(255, 83, 173, 0.2);
+}
+
+button:focus-visible, .boton:focus-visible, .btn:focus-visible, a.boton:focus-visible {
+  outline: 2px solid rgba(255, 255, 255, 0.55);
+  outline-offset: 4px;
+}
+
+button:active, .boton:active, .btn:active, a.boton:active {
+  transform: translateY(1px);
+}
+
+input, .form-control {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #eef2ff;
+  border-radius: 16px;
+  padding: 0.95rem 1rem;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+}
+
+input:focus, .form-control:focus {
+  border-color: rgba(91, 102, 255, 0.85);
+  box-shadow: 0 0 0 0.2rem rgba(91, 102, 255, 0.2);
+  background: rgba(255, 255, 255, 0.09);
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 15px 35px rgba(130, 111, 255, 0.18);
+  }
+  50% {
+    box-shadow: 0 20px 50px rgba(255, 88, 184, 0.30);
+  }
+}
+
+button, .boton, .btn, a.boton {
+  animation: pulseGlow 3.8s ease-in-out infinite;
+}
