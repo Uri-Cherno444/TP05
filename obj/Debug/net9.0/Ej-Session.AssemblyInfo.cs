@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Ej-Session")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0e86a147af347506b9873165d9631a792d23c456")]
 [assembly: System.Reflection.AssemblyProductAttribute("Ej-Session")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Ej-Session")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

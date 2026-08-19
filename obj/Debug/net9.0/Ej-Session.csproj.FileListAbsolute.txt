@@ -279,4 +279,5 @@ Z:\Ej-Session-main\obj\Debug\net9.0\staticwebassets.build.endpoints.json
 Z:\Ej-Session-main\obj\Debug\net9.0\Ej-Session.csproj.Up2Date
 Z:\Ej-Session-main\obj\Debug\net9.0\Ej-Session.genruntimeconfig.cache
 Z:\Ej-Session-main\obj\Debug\net9.0\ref\Ej-Session.dll
-Z:\Ej-Session-main\obj\Debug\net9.0\compressed\b894dxo2z5-0p1q43z56d.gz
+Z:\Ej-Session-main\obj\Debug\net9.0\Ej-Session.sourcelink.json
+Z:\Ej-Session-main\obj\Debug\net9.0\compressed\b894dxo2z5-yqc32r42ld.gz

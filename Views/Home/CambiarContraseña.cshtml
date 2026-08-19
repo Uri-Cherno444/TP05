@@ -1,0 +1,32 @@
+@{
+    ViewData["Title"] = "Cambiar Contraseña";
+}
+
+<h1>Cambiar Contraseña</h1>
+<h2>Usuario: @ViewBag.Usuario</h2>
+
+@if (!string.IsNullOrEmpty(ViewBag.Mensaje))
+{
+    <p>@ViewBag.Mensaje</p>
+}
+
+<form action="@Url.Action("CambiarContraseña", "Home")" method="POST">
+    <div>
+        <label>Contraseña actual:</label>
+        <input type="password" name="contraseñaActual" required>
+    </div>
+
+    <div>
+        <label>Nueva contraseña:</label>
+        <input type="password" name="nuevaContraseña" required>
+    </div>
+
+    <div>
+        <label>Confirmar nueva contraseña:</label>
+        <input type="password" name="confirmarNuevaContraseña" required>
+    </div>
+
+    <button type="submit">Actualizar contraseña</button>
+</form>
+
+<a href="@Url.Action("Bienvenida", "Home")">Volver</a>

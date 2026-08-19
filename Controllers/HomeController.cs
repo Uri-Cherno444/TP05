@@ -64,6 +64,53 @@ public class HomeController : Controller
         return View();
     }
 
+    [HttpGet]
+    public IActionResult CambiarContraseña()
+    {
+        string usuario = HttpContext.Session.GetString("usuario");
+        if (string.IsNullOrEmpty(usuario))
+        {
+            return RedirectToAction("Index");
+        }
+
+        ViewBag.Usuario = usuario;
+        return View();
+    }
+
+    [HttpPost]
+    public IActionResult CambiarContraseña(string contraseñaActual, string nuevaContraseña, string confirmarNuevaContraseña)
+    {
+        string usuario = HttpContext.Session.GetString("usuario");
+        if (string.IsNullOrEmpty(usuario))
+        {
+            return RedirectToAction("Index");
+        }
+
+        ViewBag.Usuario = usuario;
+
+        if (string.IsNullOrWhiteSpace(contraseñaActual) || string.IsNullOrWhiteSpace(nuevaContraseña) || string.IsNullOrWhiteSpace(confirmarNuevaContraseña))
+        {
+            ViewBag.Mensaje = "Debes completar todos los campos.";
+            return View();
+        }
+
+        if (nuevaContraseña != confirmarNuevaContraseña)
+        {
+            ViewBag.Mensaje = "La contraseña nueva y la confirmación no coinciden.";
+            return View();
+        }
+
+        bool cambio = BD.CambiarContraseña(usuario, contraseñaActual, nuevaContraseña);
+        if (cambio)
+        {
+            ViewBag.Mensaje = "Contraseña cambiada correctamente.";
+            return View();
+        }
+
+        ViewBag.Mensaje = "La contraseña actual es incorrecta.";
+        return View();
+    }
+
     [HttpPost]
     public IActionResult CerrarSesion()
     {
